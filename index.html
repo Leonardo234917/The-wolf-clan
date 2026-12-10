@@ -1,48 +1,35 @@
 <!DOCTYPE html>
-<html lang="es">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>The Wolf | League Max</title>
+<html lang="es"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090909"><title>The Wolf | Clan League Max</title>
 <style>
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:#080808;color:#eee;font-family:Arial,sans-serif}
-header{padding:13px 5%;display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:2px solid #e50920;background:#050505}
-.logo{font-size:23px;font-weight:900;letter-spacing:1px;white-space:nowrap}.logo span,h1 span{color:#e50920}
-nav{display:flex;gap:15px;flex-wrap:wrap}nav a{color:#ddd;text-decoration:none;font-size:14px;font-weight:bold}nav a:hover{color:#e50920}
-.hero{padding:70px 7%;min-height:330px;background:linear-gradient(90deg,#050505 20%,#050505aa 60%,#05050533),url('wolf-banner.png') center/cover;display:flex;align-items:center}
-.hero h1{font-size:clamp(42px,7vw,78px);margin:0}.hero p{font-size:20px;max-width:520px;color:#ccc;line-height:1.5}
-.btn{display:inline-block;background:#e50920;color:white;padding:13px 22px;border-radius:6px;text-decoration:none;font-weight:bold;margin-top:12px}
-.content{display:grid;grid-template-columns:1fr 1fr;gap:20px;padding:28px 7%}
-.card{background:#111;border:1px solid #292929;border-left:3px solid #e50920;border-radius:9px;padding:22px}
-h2{margin-top:0;color:#e50920}li{margin:10px 0;line-height:1.45}
-.join{text-align:center;padding:30px 7%;background:#111;border-top:1px solid #e50920}
-footer{text-align:center;padding:20px;color:#888;border-top:1px solid #222}footer b{color:#e50920}
-/* Ajuste vertical para celulares */
-@media(max-width:600px){
- header{display:flex;flex-direction:column;text-align:center;padding:15px 10px}
- .logo{font-size:25px}
- nav{justify-content:center;gap:18px}
- nav a{font-size:14px}
- .hero{padding:42px 22px 35px;min-height:390px;background:linear-gradient(180deg,#05050566,#050505ee),url('wolf-banner.png') 65% center/cover;align-items:flex-end}
- .hero h1{font-size:48px}
- .hero p{font-size:16px;line-height:1.55}
- .content{display:flex;flex-direction:column;gap:14px;padding:16px}
- .card{padding:20px 18px}
- .join{padding:28px 18px}
- .btn{width:100%;max-width:300px;text-align:center;padding:14px}
- footer{font-size:13px;padding:18px 10px}
-}
-</style>
-</head>
-<body>
-<header><div class="logo">THE <span>WOLF</span> 🐺</div><nav><a href="#inicio">Inicio</a><a href="#clan">Clan</a><a href="#reglas">Reglas</a><a href="#unete">Únete</a></nav></header>
-<section class="hero" id="inicio"><div><h1>THE <span>WOLF</span></h1><p><i>Más que un clan, una familia.</i><br>Un clan de League Max donde la unión, el respeto y la pasión por el juego nos hacen más fuertes.</p><a class="btn" href="#unete">Únete a la manada</a></div></section>
-<main class="content">
-<section class="card" id="clan"><h2>🐺 Nuestro clan</h2><p>The Wolf es un clan de League Max formado por jugadores con espíritu de equipo, siempre buscando mejorar y disfrutar juntos del juego.</p><p><b>Unidos somos más fuertes.</b></p></section>
-<section class="card" id="reglas"><h2>📜 Reglas</h2><ol><li>Respeta a todos los miembros.</li><li>No hagas spam ni insultos.</li><li>Ayuda al clan y a tus compañeros.</li><li>Juega con compromiso.</li><li>Sigue las indicaciones del líder.</li></ol></section>
-</main>
-<section class="join" id="unete"><h2>¿Quieres unirte?</h2><p>Forma parte de The Wolf y demuestra tu talento.</p><a class="btn" href="https://www.tiktok.com/">¡Únete al clan!</a><p><small>Cambia este enlace por el contacto o invitación de tu clan.</small></p></section>
-<footer><b>The Wolf</b> © 2026 | Clan de League Max</footer>
-</body></html>
+:root{--red:#e50920;--bg:#090909;--panel:#151515;--text:#f4f4f4;--muted:#bbb}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif;line-height:1.55}
+header{position:sticky;top:0;z-index:5;background:#080808;border-bottom:2px solid var(--red);padding:14px;text-align:center}
+.brand{margin:0 0 9px;font-size:30px;font-weight:900}.brand span,h2 span,.hero h1 span{color:var(--red)}
+nav{display:flex;justify-content:center;gap:20px;flex-wrap:wrap}nav a{color:white;text-decoration:none;font-weight:bold}
+main{max-width:900px;margin:auto;padding:16px}
+.hero{text-align:center;padding:40px 16px 32px;border-radius:14px;background:radial-gradient(ellipse at top,#38070d,#111 60%,#090909)}
+.wolf{font-size:65px;margin:0}.hero h1{font-size:clamp(36px,10vw,58px);line-height:1.1;margin:0}
+.tagline{font-style:italic;font-size:18px;color:#ddd}.intro{max-width:650px;margin:12px auto 22px;color:var(--muted)}
+.button{display:inline-block;background:var(--red);color:white;text-decoration:none;border-radius:9px;padding:14px 20px;font-size:17px;font-weight:800;margin:6px;width:min(100%,360px);text-align:center}.button:hover{background:#b90016}
+section{background:var(--panel);border:1px solid #292929;border-left:4px solid var(--red);border-radius:12px;padding:22px 20px;margin:22px 0}
+h2{font-size:27px;margin:0 0 12px}li{margin:8px 0}.discord{text-align:center}.discord p{color:var(--muted)}
+footer{text-align:center;color:#888;padding:20px 10px;font-size:13px}
+@media(min-width:700px){main{padding:28px}.hero{padding:55px 28px 45px}section{padding:28px}}
+</style></head><body>
+<header><p class="brand">THE <span>WOLF</span> 🐺</p><nav>
+<a href="#inicio">Inicio</a><a href="#clan">Clan</a><a href="#reglas">Reglas</a><a href="#discord">Únete</a>
+</nav></header><main>
+<div class="hero" id="inicio"><p class="wolf">🐺</p><h1>THE <span>WOLF</span></h1>
+<p class="tagline">Más que un clan, una familia.</p>
+<p class="intro">Un clan de League Max donde la unión, el respeto y la pasión por el juego nos hacen más fuertes.</p>
+<a class="button" href="https://discord.gg/zK9tYJbsA" target="_blank" rel="noopener noreferrer">Únete a la manada en Discord</a></div>
+<section id="clan"><h2>🐺 <span>Nuestro clan</span></h2>
+<p>The Wolf es un clan de League Max formado por jugadores con espíritu de equipo, siempre buscando mejorar y disfrutar juntos del juego.</p><p>¡Ven, conoce a la manada y juega con nosotros!</p></section>
+<section id="reglas"><h2>📜 <span>Reglas del clan</span></h2><ul>
+<li>Respeta a todos los miembros.</li><li>No hagas spam ni insultes.</li><li>Ayuda al clan y a tus compañeros.</li><li>Juega con compromiso y buena actitud.</li><li>Participa y mantén activa la comunidad.</li>
+</ul></section>
+<section class="discord" id="discord"><h2>🐺 <span>¿Quieres unirte?</span></h2><p>Entra a nuestro Discord y forma parte de The Wolf.</p>
+<a class="button" href="https://discord.gg/zK9tYJbsA" target="_blank" rel="noopener noreferrer">Entrar al Discord</a></section>
+</main><footer>The Wolf © 2026 | Clan de League Max</footer></body></html>
